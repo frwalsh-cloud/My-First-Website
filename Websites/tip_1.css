@@ -1,0 +1,30 @@
+a:link, a:visited {
+  background-color:   #E57E59;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+a:hover, a:active {
+  background-color:  #fda889;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 1.5;
+    padding: 0;
+    background-color: #E6BBA8;
+    color: #E57E59;
+    text-align: center;
+
+}  
+p {
+    font-size: 30px; }
+h1 {
+    font-size: 50px;
+    font-weight:bolder
+}
+img{
+    width: 500px;
+}
